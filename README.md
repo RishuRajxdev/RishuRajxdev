@@ -57,7 +57,7 @@
     </tr>
   </table>
   <br />
-  <a href="https://leetcode.com/u/_RishuRajjha/">
+  <a href="https://leetcode.com/u/Rishu63/">
     <img src="https://leetcard.jacoblin.cool/_Rishurajjha?theme=dark&font=baloo&ext=activity" alt="LeetCode Stats" />
   </a>
 </div>
