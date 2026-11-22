@@ -45,7 +45,7 @@
   <table>
     <tr>
       <td align="center">
-        <a href="https://leetcode.com/u/_RishuRajjha/">
+        <a href="https://leetcode.com/u/Rishu63/">
           <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
         </a>
       </td>
