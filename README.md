@@ -58,6 +58,6 @@
   </table>
   <br />
   <a href="https://leetcode.com/u/Rishu63/">
-    <img src="https://leetcard.jacoblin.cool/_Rishurajjha?theme=dark&font=baloo&ext=activity" alt="LeetCode Stats" />
+    <img src="https://leetcard.jacoblin.cool/Rishu63?theme=dark&font=baloo&ext=activity" alt="LeetCode Stats" />
   </a>
 </div>
